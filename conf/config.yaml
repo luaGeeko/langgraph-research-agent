@@ -1,0 +1,19 @@
+# config/config.yaml
+
+paths:
+  data_dir: "./data"
+  index_dir: "./vector_store/faiss_index"
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 200
+  separators: ["\n\n", "\n", ".", " ", ""]
+  embedding_model: "BAAI/bge-small-en-v1.5"
+  device: "cpu" # change to 'cuda' or 'mps' if scaling up later
+  top_k_retrieval: 3
+  extract_tables: true  # Track table parsing toggles centrally
+  extract_images: false # Flag for image-caption parsing
+
+agent:
+  llm_model: "gemini-2.5-flash"
+  temperature: 0.2

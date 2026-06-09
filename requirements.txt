@@ -1,0 +1,16 @@
+# handling production level settings
+hydra-core
+# langchain and langgraph dependencies
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+arxiv
+duckduckgo-search
+ddgs
+python-dotenv
+# rag pipeline depdencies
+pymupdf
+sentence-transformers
+faiss-cpu
